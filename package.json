@@ -1,0 +1,14 @@
+{
+  "name": "mt1-library-labexam",
+  "version": "1.0.0",
+  "description": "Library Book Management using Node.js and Express.js",
+  "type": "module",
+  "main": "expressApp.js",
+  "scripts": {
+    "http": "node httpServer.js",
+    "express": "node expressApp.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
